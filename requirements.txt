@@ -1,0 +1,5 @@
+pytest>=7.0
+pytest-cov>=4.0
+paho-mqtt>=1.6
+RPi.GPIO>=0.7.1 ; platform_machine == "armv7l" or platform_machine == "aarch64"
+smbus2>=0.4 ; platform_machine == "armv7l" or platform_machine == "aarch64"

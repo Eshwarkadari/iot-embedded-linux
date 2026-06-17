@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.db
+*.o
+gpio_driver
+i2c_driver
+uart_driver
+gpio_driver_debug
+.venv/
+venv/
+.coverage
+htmlcov/
+trace.log
